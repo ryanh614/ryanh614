@@ -14,6 +14,16 @@ Analyzing 400,000+ Spotify songs to quantify what drives popularity using statis
 - Tools: R, SQL, Python, Quarto
 
 ---
+## Past Research
+**USC Acoustic Simulation — Research Assistant**
+Developed a 3D acoustic simulation model of a USC classroom using the Finite-Difference Time-Domain method.
+- Optimized boundary conditions and validated results against recorded impulse responses
+  
+- Presented to 200+ attendees at the USC Undergraduate Symposium
+
+- Tools: Python (NumPy, Matplotlib)
+
+---
 ## Skills 
 **Languages:** R, SQL, Python, LaTeX
 
